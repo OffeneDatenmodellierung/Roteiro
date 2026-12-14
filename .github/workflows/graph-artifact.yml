@@ -67,7 +67,7 @@ jobs:
       # compiler that changes with no commit behind it makes a difference in the
       # exported graph unattributable. The floating-is-fine rule applies to jobs
       # whose pass condition is behaviour; this job's output *is* the product.
-      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # master
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master
         with:
           toolchain: "1.98"
       # A failed run must still save its cache; see the `checks` job in `ci.yml`.
